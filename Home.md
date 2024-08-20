@@ -1,0 +1,49 @@
+#    descrição do problema 
+a cidade de cabo verde não oferece um lugar amplo e acessível para a população ter acesso as vagas de emprego na cidade, a nossa plataforma oferece uma visão clara e objetiva para a população em relação as vagas de emprego.
+
+# 1. Público-Alvo:
+
+Candidatos a Emprego: Residentes da cidade que estão buscando emprego ou oportunidades de estágio.
+
+Empresas Locais: Negócios locais, startups e grandes empresas que precisam de novos talentos.
+
+Agências de Emprego: Parceria com agências para anúncios de vagas e serviços de recrutamento.
+
+# 2. Funcionalidades Principais:
+
+Cadastro de Usuário:
+
+Candidatos: Criação de perfis com currículo, portfólio e preferências de emprego.3. Monetização:
+Anúncios: Espaços publicitários para empresas locais e serviços relacionados ao emprego.
+
+
+Empresas: Criação de perfis empresariais com informações sobre a empresa e vagas abertas.
+
+Busca e Filtros de Vagas:
+
+Sistema de busca avançada para os candidatos, permitindo filtrar por área, cargo, salário, tipo de contrato, etc.
+Mapa de vagas com geolocalização, mostrando empregos próximos.
+
+Sistema de Alertas:
+
+Notificações por e-mail ou SMS para candidatos quando novas vagas, correspondentes ao perfil, forem publicadas.
+
+Notificações para empresas quando candidatos com o perfil desejado se cadastrarem.
+
+Avaliações e Feedback:
+
+Candidatos podem avaliar empresas após entrevistas ou experiências de trabalho.
+
+Empresas podem dar feedbacks e notas para candidatos.
+
+Calendário de eventos na cidade relacionados ao emprego e networking.
+
+Inscrição para workshops, feiras de emprego, palestras, etc.
+
+Integração com Redes Sociais:
+
+Compartilhamento de vagas e perfis em redes sociais.
+
+Login via redes sociais para facilitar o cadastro.
+
+ 
