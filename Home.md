@@ -13,9 +13,7 @@ Agências de Emprego: Parceria com agências para anúncios de vagas e serviços
 
 Cadastro de Usuário:
 
-Candidatos: Criação de perfis com currículo, portfólio e preferências de emprego.3. Monetização:
-Anúncios: Espaços publicitários para empresas locais e serviços relacionados ao emprego.
-
+Candidatos: Criação de perfis com currículo, portfólio e preferências de emprego.
 
 Empresas: Criação de perfis empresariais com informações sobre a empresa e vagas abertas.
 
@@ -45,5 +43,13 @@ Integração com Redes Sociais:
 Compartilhamento de vagas e perfis em redes sociais.
 
 Login via redes sociais para facilitar o cadastro.
+
+3. Monetização:
+Anúncios: Espaços publicitários para empresas locais e serviços relacionados ao emprego.
+
+
+# conclusão
+
+Essa plataforma pode se tornar um ponto de referência para quem busca emprego e para empresas que procuram talentos na cidade, ajudando a fortalecer a economia local e a facilitar a contratação de pessoas da comunidade.
 
  
