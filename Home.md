@@ -52,4 +52,7 @@ Anúncios: Espaços publicitários para empresas locais e serviços relacionados
 
 Essa plataforma pode se tornar um ponto de referência para quem busca emprego e para empresas que procuram talentos na cidade, ajudando a fortalecer a economia local e a facilitar a contratação de pessoas da comunidade.
 
- 
+            ID  |  DESCRIÇÃO    || ENTRADA       |SAIDA          |
+| ------------- | ------------- || ------------- | ------------- |
+| Content Cell  | Content Cell  || Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  || Content Cell  | Content Cell  |
