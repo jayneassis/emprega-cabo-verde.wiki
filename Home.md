@@ -52,7 +52,12 @@ Anúncios: Espaços publicitários para empresas locais e serviços relacionados
 
 Essa plataforma pode se tornar um ponto de referência para quem busca emprego e para empresas que procuram talentos na cidade, ajudando a fortalecer a economia local e a facilitar a contratação de pessoas da comunidade.
 
-            ID  |  DESCRIÇÃO    || ENTRADA       |SAIDA          |
-| ------------- | ------------- || ------------- | ------------- |
-| Content Cell  | Content Cell  || Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  || Content Cell  | Content Cell  |
+| ID  |  DESCRIÇÃO    | ENTRADA |SAIDA     |
+| ------------- | ------------- | ------------- | ------------- |
+| fr1 | cadastro de usuário |formulários de registro, verificação de e-mails, política de senhas| cadastro de usuário criado |
+| fr2 | login no sistema |usuário, senha| tela principal do sistema |
+| fr3 | cadastro de vagas | descrição da vaga, carga horaria e salario | vaga cadastrada com sucesso |
+| fr4 | pesquisas de vagas| campo de pesquisa | vagas disponíveis |
+| fr5 | anúncios publicitários| serviços relacionados | sair empregado |
+                 
+                 
