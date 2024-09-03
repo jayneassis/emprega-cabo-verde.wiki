@@ -55,9 +55,15 @@ Essa plataforma pode se tornar um ponto de referência para quem busca emprego e
 | ID  |  DESCRIÇÃO    | ENTRADA |SAIDA     |
 | ------------- | ------------- | ------------- | ------------- |
 | fr1 | cadastro de usuário |formulários de registro, verificação de e-mails, política de senhas| cadastro de usuário criado |
-| fr2 | login no sistema |usuário, senha| tela principal do sistema |
+| fr2 | Login no sistema |usuário, senha| tela principal do sistema |
 | fr3 | cadastro de vagas | descrição da vaga, carga horaria e salario | vaga cadastrada com sucesso |
 | fr4 | pesquisas de vagas| campo de pesquisa | vagas disponíveis |
 | fr5 | anúncios publicitários| serviços relacionados | sair empregado |
+
+| tipo  |  DESCRIÇÃO    |
+| ------------- | ------------- |
+|segurança | politicas de senhas, verificação de senhas|
+| desempenho | o site vai suportar apenas 8 usuários ao mesmo tempo|
+
                  
                  
